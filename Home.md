@@ -1,6 +1,6 @@
 Welcome to the frontend-data wiki!
 
-# Content
+## Content
 
 * [Research]()
 * [Data cleaning]()
