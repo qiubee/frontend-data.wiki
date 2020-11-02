@@ -1,5 +1,3 @@
-# Debriefing
-
 De opdrachtomschrijving van de Volkskrant.
 
 ## Hoofdvraag
