@@ -1,4 +1,4 @@
-Welcome to the frontend-data wiki!
+The wiki about the process from data to interactive visualization with d3.
 
 ## Content
 
