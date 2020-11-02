@@ -2,7 +2,7 @@ Welcome to the frontend-data wiki!
 
 ## Content
 
-* [Debriefing]()
+* [Debriefing](Debriefing)
 * [Research]()
 * [Data cleaning]()
 * [Visualizing with d3]()
