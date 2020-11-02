@@ -1,4 +1,4 @@
-The wiki about the process from data to interactive visualization with d3.
+The wiki about the process from raw data to an interactive visualization with d3.
 
 ## Content
 
