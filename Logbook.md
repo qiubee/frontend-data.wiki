@@ -6,6 +6,10 @@ Github repo aangemaakt. Express server opgezet. Ik heb de kickoff van de Volkskr
 
 ## Dinsdag
 
+Gezocht naar openbare datasets over autogebruik en gerelateerde zaken. Links naar bronnen van gevonden datasets toegevoegd aan research doc. Verder gegaan met data transformeren. Ik heb met `pandas` de twee datasets *GEBIEDSBEHEER* en *TARIEFDEEL* samengevoegd. Nu staan er een paar van de gebiedsbeheerders in de nieuwe dataset. Ik heb ook een demo'tje met de `matplotlib` package gedaan over het maken van een grafiek. Verder wil ik kijken of ik meerdere datasets bij de gecombineerde dataset kan toevoegen.
+
+Ik heb in Jupyterbook de stappen beschreven voor het combineren van de data. Ook heb ik een begin gemaakt met het combineren van andere datasets in een nieuw script. Daar heb ik nu alleen nog een functie die alle data in elke Dataframe laat zien. De Jupyterbooks die ik heb gemaakt vandaag zijn *Combine*, *DataClean* & *CombineDatasets* en zijn te vinden in de ***car-city-data-analysis*** repo.
+
 ## Woensdag
 
 ## Donderdag
