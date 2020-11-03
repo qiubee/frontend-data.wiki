@@ -1,1 +1,1 @@
-The data cleaning and tranforming I've done is not done with JavaScript but Python instead. To see what I've done in Python you can go to the ***car-city-data-analysis*** repo and go to the notebook folder.
+Het data opschonen en transformeren heb ik niet gedaan in JavaScript maar in Python. Ik heb in Jupyter Notebooks geschreven wat ik heb gedaan om de data op te schonen en te transformeren. In de repo ***car-city-data-analysis*** zit een folder *notebooks* waar alles in beschreven staat.
