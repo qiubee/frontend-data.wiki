@@ -1,0 +1,1 @@
+The data cleaning and tranforming I've done is not done with JavaScript but Python instead. To see what I've done in Python you can go to the ***car-city-data-analysis*** repo and go to the notebook folder.
