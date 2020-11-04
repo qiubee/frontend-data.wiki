@@ -12,6 +12,8 @@ Ik heb in Jupyterbook de stappen beschreven voor het combineren van de data. Ook
 
 ## Woensdag
 
+Ik ben verder gegaan met het combineren van meerdere datasets. Ik heb een functie gemaakt om alle keys die overeenkomen te geven. Daarmee kan ik de datasets mee samenvoegen. Om dat te doen heb ik een functie gemaakt die de datasets samenvoegd op basis van de keys die meegegeven wordt. Als er geen match is wordt het overgeslagen. Verder heb ik een probleem dat ik niet in een keer alle datasets kan samenvoegen op 1 key. Daarom heb ik een loop gemaakt die twee datasets met elkaar samenvoegd als er wel een match is van de key. Om dit te doen wil ik loopen over de lijst met DataFrames en met de index twee datasets mee te geven om samen te voegen. Dit lukte alleen niet. Ik heb toen gezocht hoe je moet wrappen over een lijst. Ik heb een oplossing gevonden en daar een functie van gemaakt, zodat ik later dat niet een voor een hoef te doen. Ik moet alleen nog voor elkaar krijgen om de index van de DataFrames te krijgen.
+
 ## Donderdag
 
 ## Vrijdag
