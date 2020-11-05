@@ -16,6 +16,16 @@ Ik ben verder gegaan met het combineren van meerdere datasets. Ik heb een functi
 
 ## Donderdag
 
+Ik ben verder gegaan met het samenvoegen van de DataFrames. Ik heb de functie afgemaakt en voegt nu DataFrames samen als er een match is met het key-woord. Als alle matches zijn gevonden geeft het de complete Dataframe terug. Ik zag dat er niet bij alle een match was, dus heb ik de DataFrames die nog missen toegevoegd. Nu ik een complete DataFrame had zag ik dat er subtiele verschillen zaten in de ID's. Die heb ik van elkaar gescheiden en de namen ies verandert. Ook heb ik kolommen eruit gehaald die niet relevant waren of geen waarden hadden. Als laatst heb ik geexporteerd als csv bestand.
+
+Voor de presentatie moest ik nog een concept schrijven om mijn idee uit te leggen. Ik heb onderzoeksvragen en deelvragen geformuleerd en in de wiki gezet.
+
+Tijdens de presentatie kreeg ik goede feedback van Joris Tieleman over mijn onderzoeksvragen en mijn visualisatie concept:
+
+> Goeie fundamentele vraag, en fijn als je dat zo in beeld kan brengen. Zou mooi zijn om het te koppelen aan andere variabelen over de steden, om te zoeken naar conclusies als "steden met relatief veel oude/linkse/... mensen hebben meer parkeerplaatsen per inwoner".
+
+Ik wil daarom verder gaan met het zoeken naar andere datasets over de inwoners van een plaats. Ook had Laurens een goede tip om vijf steden met vijf dorpen te vergelijken. Als ik een dataset heb die ook dorpen of middelgrote dorpen heeft, wil ik dat er aan toevoegen. Maar eerst wil ik een kaart maken en de plaats in de database samenvoegen met de geolocatie van een gemeente of stad. Daarna wil ik de gegevens over de inwoners van de plaats toevoegen om daarmee te vergelijken. Als dat niet lukt wil ik het met meerdere stacked bar-charts of andere visualisatievormen proberen de verschillen over te laten komen.
+
 ## Vrijdag
 
 # Week 2 (9 tot 13 november)
