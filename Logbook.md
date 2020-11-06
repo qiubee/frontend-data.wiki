@@ -28,6 +28,29 @@ Ik wil daarom verder gaan met het zoeken naar andere datasets over de inwoners v
 
 ## Vrijdag
 
+Vandaag ben ik verder gaan zoeken naar geo data voor het combineren van de namen van de plaatsen met de geometrie van Nederland. Ik wil de omtrek van de plaats laten zien waar de parkeerplaatsen zitten. Daarvoor wil ik de namen van gemeenten hebben waar de plaatsen toe behoren, zodat ik bij de plaats de gemeente kan neerzetten. Voor de gemeenten wil ik de geometrie hebben en die laten zien op een kaart.
+
+Ik heb als eerst de namen van de plaatsen gevonden. Alleen is dat een .txt-bestand, dus moet ik het nog omzetten naar csv. Dat doe ik later. Daarna heb ik gezocht naar de geo-data van gemeentegrenzen. Die heb ik gevonden bij het CBS, alleen is het bestandstype *.gpkg*. Dit maakt het iets lastiger om de data uit te halen. Gelukkig is er voor Python een package **`geopandas`** waar je het kan lezen. De moeilijkheid daarbij is dat je eerst meerdere dependencies moet installeren, wil je `geopandas` kunnen laten werken. Dit alles maakt het iets ingewikkelder dan gedacht, maar ik hoop dat het gaat werken.
+
+Ik heb de installatie van `geopandas` gedaaan. Dit ging best wel moeizaam, omdat ik ging installeren met pip. Eerst moest ik de volgende dependencies van `geopandas` installeren:
+
+* **`fiona`**
+* **`pyproj`**
+* **`shapely`**
+* **`rtree`**
+
+Om te beginnen bij `fiona`. Om `fiona` te installeren moet je eerst `gdal` geinstalleerd hebben. Om dat uit te zoeken was een speurwerk, maar uiteindelijk zag ik dat je `libgdal-dev` kon installeren. Ik heb deze [install guide](https://mothergeo-py.readthedocs.io/en/latest/development/how-to/gdal-ubuntu-pkg.html) gevolgd en daarna had ik GDAL geinstalleerd. Toen kon ik ook `fiona` installeren.
+
+Toen kwamen `pyproj` en `shapely`. Die waren makkelijk. Ik kon ze gelijk installeren. Maar toen moest ik `rtree` installeren, maar die hadden geen automatische manier om het te installeren. Ik las in de [documentatie](https://rtree.readthedocs.io/en/latest/install.html) dat ik `libspatialindex` moest installeren. Ik ging naar hun [documentatie](https://libspatialindex.org/en/latest/) maar daar kon je alleen met anaconda installeren. Toen zat ik vast, want ik wilde niet anaconda installeren omdat ik al pip heb en er was geen andere manier om het te doen. Maar na een tijdje zoeken zag ik dat Harvard een [pagina](https://rce-docs.hmdc.harvard.edu/book/installing-modules-source-code) had om modules te installeren van de broncode. Dit werkte, gelukkig! Na het uitgepakt te hebben en heb ik de volgende commands gebruikt om het te installeren:
+
+```bash
+$ /configure; make; make install
+```
+
+Toen had ik `rtree` eindelijk geinstalleerd. Toen moest ik alleen nog `geopandas` installeren. Dat ging ook goed en kon ik eindelijk `geopandas` gebruiken.
+
+Met `geopandas` heb ik het gpkg-bestand die ik gevonden had van het [CBS](https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/cbs-gebiedsindelingen) kunnen inzien. Ik kon een van de indelingen, namelijk *Arbeidsmarktregio*, uitlezen. Ik wil de gemeenten vinden en die later combineren met het bestand van GeoNames en die met de RDW-dataset die ik al heb gecombineerd.
+
 # Week 2 (9 tot 13 november)
 
 ## Maandag
