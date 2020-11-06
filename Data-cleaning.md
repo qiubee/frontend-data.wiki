@@ -19,4 +19,4 @@ Daarna ben ik overgegaan op het combineren van meerdere datasets. Dit bleek al e
 
 Voor het combineren van geometrische gegevens met de grote dataset die ik eerder heb gecreërd, heb ik `geopandas` gebruikt voor het uitlezen van gpkg-bestand van het CBS en het gecombineerd met de grote dataset.
 
-[> **Lees hier hoe ik met `geopandas` geo-data combineer met de grote dataset**]()
+[> **Lees hier hoe ik met `geopandas` geo-data combineer met de grote dataset**](https://github.com/qiubee/car-city-data-analysis/blob/master/notebooks/Geometry.ipynb)
