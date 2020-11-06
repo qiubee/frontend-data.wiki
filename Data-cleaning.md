@@ -16,3 +16,7 @@ Het bleek makkelijk te zijn om de kolommen samen te voegen op een key en om de w
 Daarna ben ik overgegaan op het combineren van meerdere datasets. Dit bleek al een stuk lastiger, want niet elke dataset had dezelfde kolomwaarden. Ik heb daarom meerdere keren verschillende twee datasets proberen samen te voegen en elke keer aan een list toe te voegen. Het is uiteindelijk gelukt om met een paar functies alle datasets samen te voegen en heb ik een dataset van duizenden rijen en 23 kolommen als csv-bestand.
 
 [> **Lees hier hoe ik d.m.v. functies meerdere datasets heb samengevoegd**](https://github.com/qiubee/car-city-data-analysis/blob/master/notebooks/CombineDatasets.ipynb)
+
+Voor het combineren van geometrische gegevens met de grote dataset die ik eerder heb gecreërd, heb ik `geopandas` gebruikt voor het uitlezen van gpkg-bestand van het CBS en het gecombineerd met de grote dataset.
+
+[> **Lees hier hoe ik met `geopandas` geo-data combineer met de grote dataset**]()
