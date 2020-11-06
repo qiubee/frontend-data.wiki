@@ -1,5 +1,3 @@
-# Concept
-
 ## Opdracht
 
 Hoe gaan verschillende gemeenten en plaatsen om met de auto en parkeergelegenheden?
