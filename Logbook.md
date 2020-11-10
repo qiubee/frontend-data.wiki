@@ -65,6 +65,8 @@ In de bestanden zitten locatiegegevens met de geometrische vorm van de locatie. 
 
 Om de gemeenten en plaatsen te matchen heb ik de data opgehaald van GeoNames. Daar staat de postcode op van elke plaats in Nederland. De data staat in een .txt bestand en moet ik op een andere manier uitlezen. Ik heb gevonden dat je met `.read_table()` een .txt-bestand uit kan lezen die met tabs gescheiden is. Daarna kon ik het gebruiken als DataFrame.
 
+Ik ben hierna verder gegaan met het schetsen van mijn concept. Ik heb een paar mogelijke visualisatievormen geschetst en een schets van hoe de uiteindelijke visualisatie eruit moet komen te zien.
+
 Nu ik alle data heb om te combineren, heb ik geprobeerd de RDW-dataset te combineren met de data uit Geonames. Toen kwam ik met een probleem. Ik kreeg een MemoryError. De data is zo groot dat het niet ruimte kan vrijmaken in het geheugen om de opdracht uit te voeren. Ik zocht hoe ik het anders kon doen. Ik zag dat je het in delen, *chunks*, kan doen en kan mergen. Dit heb ik geprobeerd, maar dat ging niet lekker omdat het steeds groter werd totdat het uit zichzelf stopte. Ik heb daarom weer gekeken naar de data, om het kleiner te maken en de informatie die ik niet gebruik eruit te halen.
 
 Ik heb uiteindelijk de RDW-dataset met 100 MB kleiner gemaakt. Toen ik het nog eens probeerde ging het beter, maar toch lukte het niet om het te combineren.
