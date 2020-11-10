@@ -65,6 +65,12 @@ In de bestanden zitten locatiegegevens met de geometrische vorm van de locatie. 
 
 Om de gemeenten en plaatsen te matchen heb ik de data opgehaald van GeoNames. Daar staat de postcode op van elke plaats in Nederland. De data staat in een .txt bestand en moet ik op een andere manier uitlezen. Ik heb gevonden dat je met `.read_table()` een .txt-bestand uit kan lezen die met tabs gescheiden is. Daarna kon ik het gebruiken als DataFrame.
 
+Nu ik alle data heb om te combineren, heb ik geprobeerd de RDW-dataset te combineren met de data uit Geonames. Toen kwam ik met een probleem. Ik kreeg een MemoryError. De data is zo groot dat het niet ruimte kan vrijmaken in het geheugen om de opdracht uit te voeren. Ik zocht hoe ik het anders kon doen. Ik zag dat je het in delen, *chunks*, kan doen en kan mergen. Dit heb ik geprobeerd, maar dat ging niet lekker omdat het steeds groter werd totdat het uit zichzelf stopte. Ik heb daarom weer gekeken naar de data, om het kleiner te maken en de informatie die ik niet gebruik eruit te halen.
+
+Ik heb uiteindelijk de RDW-dataset met 100 MB kleiner gemaakt. Toen ik het nog eens probeerde ging het beter, maar toch lukte het niet om het te combineren.
+
+Later zag ik in de data van Geonames dat ik niet de gemeente van de plaats erin had staan. Ik heb gezocht hoe ik dat moest toevoegen en daarbij moest je het bestand met alle landen uitlezen. Ik wil dit gaan doen door eerst te filteren op Nederland, daarna de postcodes eruit te halen en kopieën van de plaatsnaam weg te halen. De rest van de data kan ik dan ook verwijderen, zodat ik een klein bestand overhoud.
+
 ## Woensdag
 
 ## Donderdag
