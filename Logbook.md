@@ -55,7 +55,15 @@ Met `geopandas` heb ik het gpkg-bestand die ik gevonden had van het [CBS](https:
 
 ## Maandag
 
+x
+
 ## Dinsdag
+
+Ik ben vandaag verder gegaan met het krijgen van alle data uit het gpkg bestand. Ik heb gezoekt hoe je alle lagen uit het gpkg kon halen. Uiteindelijk had ik gevonden dat je met `fiona` alle lagen kunt uitlezen door `.listlayers()` functie te gebruiken en te loopen over de lijst met lagen. Ik heb een functie gemaakt die alle laagnamen in een lijst zet en teruggeeft, want het loopen over de lijst met lagen en uitprinten duurde lang en het was nogal groot om gelijk iets uit te lezen. Met de lijst kon ik de laag die ik wilde gebruiken met `.index()` invoeren op het bestand en de laag opslaan in een variabele.
+
+In de bestanden zitten locatiegegevens met de geometrische vorm van de locatie. Die wil ik samenvoegen met de RDW dataset om de plaatsen onder te verdelen in gemeenten.
+
+Om de gemeenten en plaatsen te matchen heb ik de data opgehaald van GeoNames. Daar staat de postcode op van elke plaats in Nederland. De data staat in een .txt bestand en moet ik op een andere manier uitlezen. Ik heb gevonden dat je met `.read_table()` een .txt-bestand uit kan lezen die met tabs gescheiden is. Daarna kon ik het gebruiken als DataFrame.
 
 ## Woensdag
 
