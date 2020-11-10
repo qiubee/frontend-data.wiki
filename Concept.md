@@ -22,3 +22,8 @@ Hoe gaan verschillende gemeenten en plaatsen om met de auto en parkeergelegenhed
 Een heatmap waar met het aantal parkeerplaatsen per provincie, plaats en per wijk. Hoe meer parkeerplaatsen, hoe donkderder de kleur. Als je op een plek klikt, zie je in een tweede visualisatie naast de kaart met meer informatie over die plek. Daarin heb je meerdere visualisaties over de plaats.
 
 In de tweede visualisatie zie je een stacked bar-chart met de verhouding tussen de type parkeerplekken in een plaats. Daarbij ook een stacked bar-chart met de leeftijdsamenstelling van die plaats.
+
+## Concept schetsen
+
+![Idea sketches about parking places in the Netherlands](https://github.com/qiubee/frontend-data/blob/master/wiki/concept-idee.jpg)
+![Complete sketch of datavisualization of parking places in the Netherlands](https://github.com/qiubee/frontend-data/blob/master/wiki/visualisation-complete.jpg)
