@@ -73,6 +73,8 @@ Ik heb uiteindelijk de RDW-dataset met 100 MB kleiner gemaakt. Toen ik het nog e
 
 Later zag ik in de data van Geonames dat ik niet de gemeente van de plaats erin had staan. Ik heb gezocht hoe ik dat moest toevoegen en daarbij moest je het bestand met alle landen uitlezen. Ik wil dit gaan doen door eerst te filteren op Nederland, daarna de postcodes eruit te halen en kopieën van de plaatsnaam weg te halen. De rest van de data kan ik dan ook verwijderen, zodat ik een klein bestand overhoud.
 
+Ik ben heel dom geweest. Ik had namelijk de [documentatie](https://download.geonames.org/export/zip/readme.txt) van Geonames niet (goed) gelezen. Het blijkt dat de kolommen *admin name1* en *admin name2* gelijk staan aan de naam van de provincie en de gemeente van de plaatsnaam. Nu ik dit weet hoef ik deze data alleen nog toe te voegen aan de RDW-dataset en daarna kan ik met d3 de kaart maken.
+
 ## Woensdag
 
 ## Donderdag
