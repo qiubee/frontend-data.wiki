@@ -77,6 +77,14 @@ Ik ben heel dom geweest. Ik had namelijk de [documentatie](https://download.geon
 
 ## Woensdag
 
+Vansaag ben ik verder gegaan met het samenvoegen van de Geonames dataset met de RDW dataset. Ik heb bij de Geonames dataset het gemiddelde genomen van de *latitude* en *longitude* en geexporteerd als csv. Daar staat nu de hierarchie van het gebied (provincie, gemeente, plaats) en de coordinaten.
+
+Daarna ben ik verder gegaan met het verwerken van de geometrische data van het CBS. Ik heb een functie geschreven die de laagnaam uitleest van het gpkg-bestand en als csv exporteert. Daar gebruik ik meerdere andere functies die ik geschreven heb, namelijk een functie die meegegeven kolommen verwijderd en de functie die ik eerder heb gemaakt die een DataFrame als csv exporteert. Ook heb ik een functie gemaakt die dat voor meerdere lagen kan doen. Uiteindelijk heb ik twee lagen, namelijk *cbs_gemeente_2020_gegeneraliseerd* en *cbs_provincie_2020_gegeneraliseerd* uit het gpkg-bestand geexporteerd. Deze bestanden bevatten geometrische data over de gebieden van provincies en gemeenten.
+
+Daarna ben ik verder gegaan met het samenvoegen van de RDW-dataset met de Geonames dataset. Eerst heb ik de naam van de kolom van de Geonames-dataset waarop ik de twee wil combineren gelijk gemaakt. Daarna heb ik kolommen weggehaald die niet relevant zijn en de twee datasets gecombineerd.
+
+Toen wilde ik groeperen op provincie, zodat ik een dataset heb gerelateerd aan de provincies, maar het groeperen met DataFrames gaat anders dan ik gedacht had. Je moet namelijk een berekening uitvoeren op de kolommen waarop je niet groepeerd. Dat is mij vandaag niet gelukt. Wat wel gelukt is, is om de som van het aantal type parkeerplaatsen te berekenen en in een nieuwe kolom te plaatsen.
+
 ## Donderdag
 
 ## Vrijdag
