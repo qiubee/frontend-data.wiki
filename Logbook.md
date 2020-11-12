@@ -87,4 +87,10 @@ Toen wilde ik groeperen op provincie, zodat ik een dataset heb gerelateerd aan d
 
 ## Donderdag
 
+Vandaag ben ik verder gegaan met het transformeren van de gecombineerde dataset en het groeperen van de provincies. Na een tijd het te proberen heb ik het voor elkaar gekregen om van de boolean waardes van de kolommen *ExitPossibleAllDay* en *OpenAllYear* de som van te berekenen en die waardes te vervangen.
+
+Toen ik alle waarden had berekend, wilde ik beginnen met het transformeren van de dataset. Ik heb gekeken wat het equivalent is van objecten in Python en dat blijken *dictionaries* te zijn: *key* en *value* waarden. Ik heb de DataFrame geconverteerd naar een dictionary met daarin een lijst met dictionaries. Hiermee wil ik de data groeperen op provincie, zodat ik twaalf dictionaries heb met daarin de opgetelde waarden van het type parkeerplek, die ik in een lijst wil zetten als waarde, het aantal parkeerplekken die het hele jaar open zijn en waar je de hele dag uit kunt rijden.
+
+Ik heb gezocht naar hoe je kunt groeperen, maar daar kwam niet een twee een antwoord op. Wat ik eruit begreep is dat je moet loopen over het aantal dictionaries, hetzelfde zoals je met *map* kunt loopen over elk object in een array, en dan een nieuwe dictionariy maakt met daarin de getransformeerde data. Het is nog erg experimenteren hoe ik dat moet doen.
+
 ## Vrijdag
