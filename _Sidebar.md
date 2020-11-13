@@ -1,6 +1,5 @@
-**Table of Contents**
+[**Table of Contents**](Home)
 
-* [Home](Home)
 * [Debriefing](Debriefing)
 * [Research](Research)
 * [Concept](Concept)
