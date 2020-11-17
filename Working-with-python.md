@@ -26,9 +26,9 @@ Het principe wat ik geleerd heb van Python is dat je vooral de kracht van Python
 
 ```javascript
 const arr = [1, 2, 3]
+let otherArr = []
 for (let i = 0; i < arr.length; i++) {
-    const item = arr[i];
-    otherArr = otherArr.push(item);
+    otherArr.push(arr[i] + 1);
 }
 ```
 
@@ -36,15 +36,16 @@ terwijl je dat in Python als volgt schrijft:
 
 ```python
 arr = [1, 2, 3]
+other_arr = []
 for i in arr:
-    otherArr = otherArr.append(i)
+    other_arr.append(i + 1)
 ```
 
 of nog korter door middel van *list comprehension*. Een manier om het loopen en toepassen in een regel te zetten en gelijk in het datatype te plaatsen:
 
 ```python
 arr = [1, 2, 3]
-otherArr = [i for i in items]
+other_arr = [i + 1 for i in arr]
 ```
 
 Python vind ik daarom een krachtige programmeertaal wat ik mee kan nemen om andere programmeertalen te begrijpen.
