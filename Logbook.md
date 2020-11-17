@@ -107,6 +107,15 @@ Nu heb ik de data die ik kan gebruiken voor het maken van de data-visualisatie. 
 
 ## Dinsdag
 
+Vandaag eerst een artikel geschreven over wat ik heb geleerd van Python. Daarna begonnen met het maken van een kaart met d3.
+
+Ik heb eerst functie aangemaakt die de svg maakt en de projectie van de kaart opzet. De configuratie die het maakt en terug geeft bewaar ik als variabele `path` om later als argument mee te geven aan de functie die te kaart gaat tekenen. Maar eerst heb ik nog een functie gemaakt die de data ophaald van het geojson-bestand. De data bewaar ik in een variabele `provincesData`.
+
+Daarna heb ik een functie gemaakt die `drawMap` heet en de kaart tekent met parameters `path` en `data`, de configuratie uit `path` en de data van `provincesData` worden meegegevan als argumenten om de kaart te tekenen. Ik maak een group aan met daarin elk een path met de vormen van de coordinaten.
+
+De kaart ziet er nog niet goed uit, want in de path attribuut `d` zie ik `NaN` staan waardoor de vormen niet goed worden getekend. Ik moet nog uitzoeken hoe dit zit.
+
+
 ## Woensdag
 
 ## Donderdag
