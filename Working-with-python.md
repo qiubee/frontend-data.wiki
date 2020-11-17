@@ -1,6 +1,6 @@
 # Working with Python
 
-Het werken met data in Python was heel leerzaam. Ik heb geleerd dat Python heel krachtig is met het verwerken van data. Je hebt namelijk meerdere mogelijkheden om met data te werken. Packages die ik heb gebruikt is `pandas`, `geopandas` en `geojson`.
+Het werken met data in Python was heel leerzaam. Ik heb geleerd dat Python heel krachtig is met het verwerken van data. Je hebt namelijk meerdere mogelijkheden om met data te werken. Om de open data te verwerken heb ik verschillende packages gebruikt. De packages die ik heb gebruikt zijn `pandas`, `geopandas` en `geojson`. Daarnaast heb ik tegelijkertijd ook de basis van Python geleerd en hoe je duidelijk en bondig code kan schrijven op de pythonic manier.
 
 ## Pandas
 
