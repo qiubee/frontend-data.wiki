@@ -115,7 +115,6 @@ Daarna heb ik een functie gemaakt die `drawMap` heet en de kaart tekent met para
 
 De kaart ziet er nog niet goed uit, want in de path attribuut `d` zie ik `NaN` staan waardoor de vormen niet goed worden getekend. Ik moet nog uitzoeken hoe dit zit.
 
-
 ## Woensdag
 
 ## Donderdag
