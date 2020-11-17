@@ -94,3 +94,21 @@ Toen ik alle waarden had berekend, wilde ik beginnen met het transformeren van d
 Ik heb gezocht naar hoe je kunt groeperen, maar daar kwam niet een twee een antwoord op. Wat ik eruit begreep is dat je moet loopen over het aantal dictionaries, hetzelfde zoals je met *map* kunt loopen over elk object in een array, en dan een nieuwe dictionariy maakt met daarin de getransformeerde data. Het is nog erg experimenteren hoe ik dat moet doen.
 
 ## Vrijdag
+
+x
+
+# Week 3 (16 tot 13 november)
+
+## Maandag
+
+Vandaag de data van de provincie getransformeerd, zodat ik een dictionary heb van elke provincie met daarin het totaal van de type parkeerplaatsen en een lijst met soorten typen parkeerplaatsen. Daarna met `geojson` de geo-data omgezet naar een shapely geometry, dat gecombineerd met de provincie data en in een geojson `Feature` gezet. Elke `Feature` heb ik in een list gezet en naar een `FeatureCollection` omgezet. Daarna de geojson naar een json-bestand geschreven.
+
+Nu heb ik de data die ik kan gebruiken voor het maken van de data-visualisatie. Ik kan later, als ik nog tijd heb, dat ook voor de gemeenten doen.
+
+## Dinsdag
+
+## Woensdag
+
+## Donderdag
+
+## Vrijdag
