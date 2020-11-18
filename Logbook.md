@@ -117,6 +117,10 @@ De kaart ziet er nog niet goed uit, want in de path attribuut `d` zie ik `NaN` s
 
 ## Woensdag
 
+Vandaag verder gegaan met het uitzoeken waarom de kaart niet goed wordt getekend. Ik heb gevonden dat in Python de `GeoDataFrame` geen *crs* had, dat staat voor **Coordinate Reference System**. Ik heb daarom gezocht naar de juiste EPSG code, een code voor het weergeven van een kaart voor een gebied, van Nederland. Ik heb in een stackoverflow artikel een site gevonden genaamd [spatialreference.org](https://spatialreference.org) die referenties heeft van elke code. De code voor Nederland is **28992**. Die heb ik toegevoegd aan het `crs` eigenschap in de `GeoDataFrame`, maar dat bleek amper verschil te geven.
+
+Wel heb ik gevonden dat je uit die referentie de projectie van d3 zou kunnen halen. Ik heb dit een beetje uitgezocht en de projectie verandert naar `geoStereographic` in plaats van `geoMercator`. Toen had ik niet meer `NaN` in het `d` attribuut, maar de elementen waren nu cirkels geworden. Omdat ik niet zeker wist of ik wel een goed GeoJSON-bestand had gemaakt heb ik gezocht voor een website die het automatisch in een kaart vertaald. Ik kwam op de site [mapshaper](https://mapshaper.org/). Daar kun je een bestand uploaden en laat de geometrie zien. Dit heb ik gedaan voor het GeoJSON-bestand en het bleek gewoon goed te zijn. Ik weet nu dat het ligt aan hoe ik de projectie heb geconfigureerd in d3 en niet aan het bestand. Nu moet ik alleen nog de juiste projectie uitvinden.
+
 ## Donderdag
 
 ## Vrijdag
