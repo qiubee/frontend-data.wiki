@@ -125,4 +125,8 @@ Wel heb ik gevonden dat je uit die referentie de projectie van d3 zou kunnen hal
 
 Ik ben vandaag weer verder gaan kijken naar de projectie van de geometrie in d3. Op een gegeven moment wist ik dat het niet aan de projectie moet zitten maar aan de coordinaten in het geojson-bestand. Na even zoeken en het bekijken van de documentatie van `pyproj` en `geopandas` naar het type coordinaten werd het mij opeens duidelijk dat de `crs` al op het Nederlandse coordinaten systeem zat en de geometrie al geprojecteerd was en daar de coordinaten op gebaseerd waren. Ik heb dit in Python verandert naar WSG 84, wat betekent dat ik in plaats van de projectie de lengte- en breedtegraad coordinaten heb van Nederland. Daarmee kan ik in d3 de projectie zelf toevoegen van Nederland.
 
+Ik heb een nieuw geojson-bestand toegevoegd en geprojecteerd met `d3.geoMercator()`, maar de kaart zag er niet goed uit. De polygonen waren namelijk niet verbonden met elkaar, waardoor de `fill` van `path` de hele svg vulde. Ik heb daarom gekeken of het aan de gekozen projectie ligt, maar dat was geen succes.
+
+Ik heb daarna gekeken of het met `topojson` werkte en dat bleek wel goed te zijn. Ik heb nu eindelijk na 3 dagen de kaart van Nederland kunnen tekenen met d3. Nu kan ik de visualisatie interactief maken door er een *choropleth map* van te maken en de data in het topojson-bestand te gebruiken.
+
 ## Vrijdag
