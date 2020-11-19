@@ -129,4 +129,6 @@ Ik heb een nieuw geojson-bestand toegevoegd en geprojecteerd met `d3.geoMercator
 
 Ik heb daarna gekeken of het met `topojson` werkte en dat bleek wel goed te zijn. Ik heb nu eindelijk na 3 dagen de kaart van Nederland kunnen tekenen met d3. Nu kan ik de visualisatie interactief maken door er een *choropleth map* van te maken en de data in het topojson-bestand te gebruiken.
 
+Het lag uiteindelijk aan de `crs` van de geometrie in [convert_gpkg_geo_data.py](https://github.com/qiubee/car-city-data-analysis/blob/5ced3b77f721a4e64c9f244323b3a12a51e3e0f1/convert_gpkg_geo_data.py#L36) die al geprojecteerd was en de polygonen die niet met elkaar verbonden waren.
+
 ## Vrijdag
