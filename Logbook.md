@@ -131,4 +131,40 @@ Ik heb daarna gekeken of het met `topojson` werkte en dat bleek wel goed te zijn
 
 Het lag uiteindelijk aan de `crs` van de geometrie in [convert_gpkg_geo_data.py](https://github.com/qiubee/car-city-data-analysis/blob/5ced3b77f721a4e64c9f244323b3a12a51e3e0f1/convert_gpkg_geo_data.py#L36) die al geprojecteerd was en de polygonen die niet met elkaar verbonden waren.
 
-## Vrijdag
+### Vrijdag
+
+Vandaag ben ik begonnen met de kaart te centreren in de svg. Ik heb de `width` en `height` parameters gebruikt om de hoogte en breedte van de svg te bepalen. Ik gebruik in plaats van deze parameters standaard getallen voor het `viewbox` attribuut.
+
+Daarna heb ik een *colorscale* aangemaakt die op basis van de input de kleur van de `fill` van de geometrie aanpast. Ik gebruik de `scaleSequentialQuantile()` functie met `interpolateBlues()` om de kleur te bepalen. Het werkt alleen nog niet maar daar ga ik later nog aan sleutelen.
+
+Daarna ben ik verder gegaan met het interactief maken van de kaart. Ik heb een functie gemaakt `addForm()` die een formulier toevoegd aan de `<div>` waar de kaart in wordt gemaakt. In die functie maak ik een `<select>` met 3 `<option>` elementen waar ik 3 categorieen in doe die je kunt selecteren waarop de kaart kan updaten. Om de juiste namen en beschrijvingen te gebruiken voor de opties heb ik een functie `createCategories()` gemaakt die op basis van de data de 3 keys uit de data haalt. Die zet ik in het `name` attribuut. Ik heb daarnaast een aparte array waar ik de geschreven beschrijvingen van de categorieen in heb gezet en die tegelijkertijd toevoeg aan de `option` elementen. Ik heb dit kunnen doen doordat ik had gevonden dat je meerdere `data()` methodes kan gebruiken in de chain:
+
+```javascript
+select.selectAll("option")
+    .data(names)
+    .enter()
+    .append("option")
+    .attr("value", function (d) {
+        return d;
+    })
+    .data(descriptions)
+    .text(function (d) {
+        return d.toLowerCase();
+    });
+```
+
+Daarna heb ik een `on("change")` event gemaakt op het `<select>` element. Dus als er een andere categorie wordt gekozen, dan wordt de event naar de `drawMap()` functie meegegeven, zodat ik de key kan krijgen uit het `<option>` element. Als ik die key heb, dan wordt data gefilterd naar de key van die categorie. Hier heb ik een functie voor gemaakt: `filterOnKey()`. Ik heb die functie bijna geheel gekopieerd van de eerdere `createCategories()` functie die ik heb gemaakt, dus ik moet die code in een eigen functie zetten later, zodat ik het kan hergebruiken. Maar als de data is gefilterd, dan wordt die meegegeven aan de `color()` functie die er nog kleuren van moet maken. Dat doe ik later.
+
+Uiteindelijk heb ik vandaag een begin gemaakt aan de interactie en hoef ik alleen nog de kleuren te laten veranderen. En ik ben best blij tot nu toe met hoeveel ik gebruik maak van functies. Het aantal regels valt tot nu toe best wel mee met max van 150 regels in totaal.
+
+## Week 4 (23 tot 17 november)
+
+### Maandag
+
+### Dinsdag
+
+### Woensdag
+
+### Donderdag
+
+### Vrijdag
