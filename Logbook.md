@@ -155,7 +155,7 @@ select.selectAll("option")
 
 Daarna heb ik een `on("change")` event gemaakt op het `<select>` element. Dus als er een andere categorie wordt gekozen, dan wordt de event naar de `drawMap()` functie meegegeven, zodat ik de key kan krijgen uit het `<option>` element. Als ik die key heb, dan wordt data gefilterd naar de key van die categorie. Hier heb ik een functie voor gemaakt: `filterOnKey()`. Ik heb die functie bijna geheel gekopieerd van de eerdere `createCategories()` functie die ik heb gemaakt, dus ik moet die code in een eigen functie zetten later, zodat ik het kan hergebruiken. Maar als de data is gefilterd, dan wordt die meegegeven aan de `color()` functie die er nog kleuren van moet maken. Dat doe ik later.
 
-Uiteindelijk heb ik vandaag een begin gemaakt aan de interactie en hoef ik alleen nog de kleuren te laten veranderen. En ik ben best blij tot nu toe met hoeveel ik gebruik maak van functies. Het aantal regels valt tot nu toe best wel mee met max van 150 regels in totaal.
+Uiteindelijk heb ik vandaag een begin gemaakt aan de interactie en hoef ik alleen nog de kleuren te laten veranderen. En ik ben best blij tot nu toe met hoeveel ik gebruik maak van functies. Als laatst viel mij op dat het aantal regels tot nu toe best wel meevalt, met een max. van 150 regels in totaal.
 
 ## Week 4 (23 tot 17 november)
 
