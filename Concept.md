@@ -5,7 +5,7 @@ Hoe gaan verschillende gemeenten en plaatsen om met de auto en parkeergelegenhed
 ## Onderzoeksvragen
 
 * Hoe verhoud het aantal parkeergelegenheden zich tot het aantal inwoners en het soort inwoners (bevolkingsamenstelling)?
-* Wat is het verschil in het aantal parkeergelegenheden tussen de stad en het dorps?
+* Wat is het verschil in het aantal parkeergelegenheden tussen de stad en het dorp?
 * Is er een verschil tussen het relatief aantal inwoners en het aantal parkeergelegenheden tussen plaatsen?
 
 ## Deelvragen
