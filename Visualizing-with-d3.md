@@ -1,5 +1,3 @@
-# Visualizing with d3
-
 Met de data van het GeoJSON-bestand ben ik begonnen met het visualiseren van een kaart van Nederland. Mijn doel is om een *choropleth-map* te maken die de verdeling van het aantal parkeerplaatsen per provincie laat zien.
 
 ## Setting up the map with `setupMap()`
