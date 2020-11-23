@@ -1,4 +1,4 @@
-The wiki about the process from raw data to an interactive visualization with d3.
+Wiki with articles about the concept, the process of combining, converting and cleaning data with Python and the process of creating an interactive visualization with D3.
 
 ## Content
 
