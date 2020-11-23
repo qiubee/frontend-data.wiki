@@ -161,10 +161,6 @@ Uiteindelijk heb ik vandaag een begin gemaakt aan de interactie en hoef ik allee
 
 ### Maandag
 
-### Dinsdag
-
-### Woensdag
-
-### Donderdag
-
-### Vrijdag
+* Interactie toegevoegd
+* Kleuren toegevoegd aan kaart
+* Legenda toegevoegd
